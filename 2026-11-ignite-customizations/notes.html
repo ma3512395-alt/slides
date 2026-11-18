@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Speaker notes: Customize Copilot for your team</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="notes">
+  <header class="notes-bar">
+    <div class="notes-title">
+      <h1>Customize Copilot for your team</h1>
+      <p id="notes-current" aria-live="polite">Speaker notes</p>
+    </div>
+    <div class="notes-tools">
+      <button type="button" id="toggle-previews" aria-pressed="true">Slides</button>
+      <button type="button" id="toggle-cut" aria-pressed="false" hidden>Cut slides</button>
+      <a href="index.html">Present</a>
+    </div>
+  </header>
+  <main id="speaker-notes" aria-label="Speaker notes"></main>
+  <nav class="notes-nav" aria-label="Slide navigation">
+    <button type="button" id="notes-prev" aria-label="Previous slide">‹</button>
+    <span id="notes-count">1 / 1</span>
+    <button type="button" id="notes-next" aria-label="Next slide">›</button>
+  </nav>
+  <noscript><p class="load-error">Enable JavaScript to display the speaker notes.</p></noscript>
+  <script src="slides.js"></script>
+  <script src="deck.js"></script>
+</body>
+</html>
